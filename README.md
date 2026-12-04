@@ -291,7 +291,7 @@ The framework is initially intended for read-only research and analysis, without
 
 A["1. Data Acquisition<br/>SCADA and APPS Data"] 
     B["2. Data Preprocessing<br/>Cleaning and Validation"]
-    C["3. Anomaly Detection<br/>Statistical and Threshold Analysis"]]
+    C["3. Anomaly Detection<br/>Statistical and Threshold Analysis"]
     D["4. False Alarm Reduction<br/>Filtering and Classification"]
     E["5. Validation<br/>Historical Event Comparison"]
     F["6. Leak Localisation<br/>Hydraulic Simulation and Chainage"]
