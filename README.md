@@ -289,17 +289,19 @@ This repository describes a proposed research framework. Actual detection perfor
 The framework is initially intended for read-only research and analysis, without direct control of pipeline operations.
 
 
-A["1. Data Acquisition<br/>SCADA and APPS Data"] 
+
+    A["1. Data Acquisition<br/>SCADA and APPS Data"]
     B["2. Data Preprocessing<br/>Cleaning and Validation"]
     C["3. Anomaly Detection<br/>Statistical and Threshold Analysis"]
     D["4. False Alarm Reduction<br/>Filtering and Classification"]
     E["5. Validation<br/>Historical Event Comparison"]
     F["6. Leak Localisation<br/>Hydraulic Simulation and Chainage"]
     G["7. Final Output<br/>Leak Status and Location"]
-    
-A --> B
-B --> C
-C --> D
-C --> E
-D --> E
-E --> F
+
+    A --> B
+    B --> C
+    C --> D
+    C --> E
+    D --> E
+    E --> F
+    F --> G
